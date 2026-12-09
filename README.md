@@ -13,6 +13,8 @@ I'm a developer with 7–8 years of coding experience, interested in building so
 - Performance optimization and tooling
 - FiveM development and optimization
 
+**Fun fact:** Most, if not all, of my repositories are private.
+
 ## Tech Stack
 
 <p align="center">
